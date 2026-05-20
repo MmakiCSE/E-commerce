@@ -1,0 +1,75 @@
+<!-- Requires standard header/navbar/footer -->
+<main class="container" style="margin-top: 100px;">
+  <div class="row">
+    <!-- Sidebar Filter -->
+    <aside class="col-md-3 mb-4">
+      <div class="glass-card p-4 position-sticky" style="top: 100px;">
+        <h5 class="text-neon mb-3">Categories</h5>
+        <ul class="nav flex-column">
+          <li class="nav-item"><a href="#" class="nav-link text-white cat-filter" data-cat="all">All Ecosystems</a></li>
+          <li class="nav-item"><a href="#" class="nav-link text-white cat-filter" data-cat="android">Android</a></li>
+          <li class="nav-item"><a href="#" class="nav-link text-white cat-filter" data-cat="apple">Apple</a></li>
+          <li class="nav-item"><a href="#" class="nav-link text-white cat-filter" data-cat="audio">High-Fidelity Audio</a></li>
+          <li class="nav-item"><a href="#" class="nav-link text-white cat-filter" data-cat="hardware">Components</a></li>
+          <li class="nav-item"><a href="#" class="nav-link text-white cat-filter" data-cat="service">Technical Support</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Product Grid -->
+    <div class="col-md-9">
+      <div class="row g-4" id="product-grid">
+        
+        <!-- Product 1 -->
+        <div class="col-lg-4 col-sm-6">
+          <div class="card glass-card product-card h-100" data-id="p1" data-name="Samsung Galaxy A36 256GB" data-price="4500" data-category="android">
+            <span class="stock-badge">In Stock</span>
+            <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&w=600&q=80" class="product-img" alt="Smartphone">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title text-white">Galaxy A36 256GB</h5>
+              <ul class="list-unstyled small text-muted mb-3">
+                <li><i class="fa-solid fa-microchip"></i> Octa-Core Processor</li>
+                <li><i class="fa-solid fa-memory"></i> 8GB RAM</li>
+              </ul>
+              <h6 class="text-neon mb-3 mt-auto">BWP 4,500.00</h6>
+              <button class="btn btn-outline-light w-100 add-to-cart">Initialize Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="col-lg-4 col-sm-6">
+          <div class="card glass-card product-card h-100" data-id="p2" data-name="Soundcore Space One ANC" data-price="1890" data-category="audio">
+            <img src="https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&w=600&q=80" class="product-img" alt="Headphones">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title text-white">Soundcore Space One</h5>
+              <ul class="list-unstyled small text-muted mb-3">
+                <li><i class="fa-solid fa-wave-square"></i> Hi-Res Audio</li>
+                <li><i class="fa-solid fa-volume-xmark"></i> Adaptive ANC</li>
+              </ul>
+              <h6 class="text-neon mb-3 mt-auto">BWP 1,890.00</h6>
+              <button class="btn btn-outline-light w-100 add-to-cart">Initialize Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="col-lg-4 col-sm-6">
+          <div class="card glass-card product-card h-100" data-id="p3" data-name="32GB DDR4 SO-DIMM Kit" data-price="1200" data-category="hardware">
+            <img src="https://images.unsplash.com/photo-1562976540-1502c2145186?auto=format&fit=crop&w=600&q=80" class="product-img" alt="RAM Modules">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title text-white">32GB DDR4 Upgrade Kit</h5>
+              <ul class="list-unstyled small text-muted mb-3">
+                <li><i class="fa-solid fa-bolt"></i> 3200MHz Speed</li>
+                <li><i class="fa-solid fa-laptop"></i> Latitude Compatible</li>
+              </ul>
+              <h6 class="text-neon mb-3 mt-auto">BWP 1,200.00</h6>
+              <button class="btn btn-outline-light w-100 add-to-cart">Initialize Cart</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</main>
