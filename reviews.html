@@ -1,41 +1,104 @@
-<!-- Requires standard header/navbar/footer -->
-<main class="container" style="margin-top: 100px; min-height: 70vh;">
-  <div class="row">
-    <!-- Input Section -->
-    <div class="col-md-5 mb-4">
-      <div class="glass-card p-4 sticky-top" style="top: 100px;">
-        <h4 class="text-neon mb-3">Submit Telemetry</h4>
-        <div class="mb-3">
-          <label class="text-muted mb-2 d-block">Component/Service Rating</label>
-          <div class="fs-3" style="cursor: pointer;">
-            <i class="fa-solid fa-star star-select text-warning" data-val="1"></i>
-            <i class="fa-solid fa-star star-select text-warning" data-val="2"></i>
-            <i class="fa-solid fa-star star-select text-warning" data-val="3"></i>
-            <i class="fa-solid fa-star star-select text-warning" data-val="4"></i>
-            <i class="fa-solid fa-star star-select text-warning" data-val="5"></i>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community Ledger | Genesis Premium Digital Ecosystem</title>
+  <!-- CSS Links -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-gradient" href="index.html">TECH<span class="text-white">CORE</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navItems">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navItems">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <!-- Made 'Community' the active link here -->
+          <li class="nav-item"><a class="nav-link active" href="reviews.html">Community</a></li>
+          <li class="nav-item"><a class="nav-link text-neon" href="shop.html">Shop Portal</a></li>
+        </ul>
+        <a href="checkout.html" class="btn btn-neon position-relative">
+          <i class="fa-solid fa-cart-shopping"></i> Cart
+          <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-counter">0</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Community / Reviews Main Content -->
+  <main class="container" style="margin-top: 100px; min-height: 70vh;">
+    <div class="row">
+      <!-- Input Section -->
+      <div class="col-md-5 mb-4">
+        <div class="glass-card p-4 sticky-top" style="top: 100px;">
+          <h4 class="text-neon mb-3">Submit Telemetry</h4>
+          <div class="mb-3">
+            <label class="text-muted mb-2 d-block">Component/Service Rating</label>
+            <div class="fs-3" style="cursor: pointer;">
+              <i class="fa-solid fa-star star-select text-warning" data-val="1"></i>
+              <i class="fa-solid fa-star star-select text-warning" data-val="2"></i>
+              <i class="fa-solid fa-star star-select text-warning" data-val="3"></i>
+              <i class="fa-solid fa-star star-select text-warning" data-val="4"></i>
+              <i class="fa-solid fa-star star-select text-warning" data-val="5"></i>
+            </div>
+          </div>
+          <textarea id="review-text" class="form-control bg-dark text-white border-secondary mb-3" rows="4" placeholder="Detail your performance findings..."></textarea>
+          <button id="submit-review" class="btn btn-primary w-100">Upload to Ledger</button>
+        </div>
+      </div>
+
+      <!-- Timeline Section -->
+      <div class="col-md-7">
+        <h3 class="mb-4 text-white">Community Ledger</h3>
+        <div id="review-timeline">
+          <!-- Default Mock Data -->
+          <div class="glass-card p-3 mb-3 border-start border-4 border-info">
+            <div class="text-warning mb-1">★★★★★</div>
+            <p class="mb-0 text-white">"The 2TB NVMe drive drastically improved my compile times. Flawless hardware."</p>
+            <small class="text-muted">- Network Architect (2 days ago)</small>
+          </div>
+          <div class="glass-card p-3 mb-3 border-start border-4 border-info">
+            <div class="text-warning mb-1">★★★★☆</div>
+            <p class="mb-0 text-white">"Solid delivery to Block 7. The Soundcore audio profile is exactly as advertised."</p>
+            <small class="text-muted">- Audio Specialist (1 week ago)</small>
           </div>
         </div>
-        <textarea id="review-text" class="form-control bg-dark text-white border-secondary mb-3" rows="4" placeholder="Detail your performance findings..."></textarea>
-        <button id="submit-review" class="btn btn-primary w-100">Upload to Ledger</button>
       </div>
     </div>
+  </main>
 
-    <!-- Timeline Section -->
-    <div class="col-md-7">
-      <h3 class="mb-4 text-white">Community Ledger</h3>
-      <div id="review-timeline">
-        <!-- Default Mock Data -->
-        <div class="glass-card p-3 mb-3 border-start border-4 border-info">
-          <div class="text-warning mb-1">★★★★★</div>
-          <p class="mb-0 text-white">"The 2TB NVMe drive drastically improved my compile times. Flawless hardware."</p>
-          <small class="text-muted">- Network Architect (2 days ago)</small>
-        </div>
-        <div class="glass-card p-3 mb-3 border-start border-4 border-info">
-          <div class="text-warning mb-1">★★★★☆</div>
-          <p class="mb-0 text-white">"Solid delivery to Block 7. The Soundcore audio profile is exactly as advertised."</p>
-          <small class="text-muted">- Audio Specialist (1 week ago)</small>
-        </div>
+  <!-- Trust Indicators -->
+  <section class="trust-bar py-3 mt-5">
+    <div class="container">
+      <div class="row text-center align-items-center">
+        <div class="col-md-3 col-sm-6"><i class="fa-solid fa-shield-halved trust-icon"></i> 24-Month Warranty</div>
+        <div class="col-md-3 col-sm-6"><i class="fa-solid fa-rotate-left trust-icon"></i> 30-Day Returns</div>
+        <div class="col-md-3 col-sm-6"><i class="fa-solid fa-users trust-icon"></i> Expert Community</div>
+        <div class="col-md-3 col-sm-6"><i class="fa-solid fa-truck-fast trust-icon"></i> Express Delivery</div>
       </div>
     </div>
-  </div>
-</main>
+  </section>
+
+  <!-- Footer -->
+  <footer class="mt-5 py-5 border-top" style="border-color: #1f2833 !important; background: #000;">
+    <div class="container text-center">
+      <h5 class="text-neon mb-3">Tech Ecosystem Manifesto</h5>
+      <p class="text-muted small w-75 mx-auto">Providing advanced computing solutions and uncompromised audio fidelity to the digital sector. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
